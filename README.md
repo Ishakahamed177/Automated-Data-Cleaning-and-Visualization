@@ -1,67 +1,101 @@
-Data Cleaning & Reporting Automation using Titanic Dataset
+# 🚢 Data Cleaning & Reporting Automation using Titanic Dataset
 
-Overview
+## 📌 Overview
 
-This project automates the process of data cleaning, report generation, and visualization using the Titanic dataset. The workflow handles missing values, removes duplicate records, generates a detailed analytical report, and creates visual summaries automatically using Python.
+This project automates the process of **data cleaning, report generation, and visualization** using the Titanic dataset. The workflow handles missing values, removes duplicate records, generates a detailed analytical report, and creates visual summaries automatically using Python.
 
-Project Objective
+---
 
-The objective of this project is to automate data preprocessing and reporting workflows while gaining practical experience in data cleaning, visualization, and reporting automation.
+## 🎯 Project Objective
 
-Features
+The objective of this project is to automate data preprocessing and reporting workflows while gaining practical experience in:
 
-- Automated data cleaning and preprocessing
-- Missing value detection and handling
-- Duplicate record identification and removal
-- Automated report generation
-- Automated chart generation and visualization
-- Export of cleaned dataset for further analysis
+* Data Cleaning
+* Data Preprocessing
+* Data Visualization
+* Report Generation
+* Workflow Automation
 
-Dataset
+---
 
-Dataset: Titanic Dataset
+## ✨ Features
 
-The dataset contains passenger information including:
+✔ Automated data cleaning and preprocessing
 
-- Passenger ID
-- Survival Status
-- Passenger Class
-- Name
-- Gender
-- Age
-- Fare
-- Ticket Details
-- Cabin Information
-- Embarkation Port
+✔ Missing value detection and handling
 
-Data Cleaning Process
+✔ Duplicate record identification and removal
+
+✔ Automated report generation
+
+✔ Automated chart generation and visualization
+
+✔ Export of cleaned dataset for further analysis
+
+---
+
+## 📊 Dataset
+
+**Dataset:** Titanic Dataset
+
+The dataset contains passenger information such as:
+
+* Passenger ID
+* Survival Status
+* Passenger Class
+* Name
+* Gender
+* Age
+* Fare
+* Ticket Details
+* Cabin Information
+* Embarkation Port
+
+---
+
+## 🧹 Data Cleaning Process
 
 The following preprocessing steps were performed:
 
-- Filled missing values in the Age column using the median value
-- Filled missing values in the Embarked column using the mode value
-- Replaced missing Cabin values with "Unknown"
-- Removed duplicate records from the dataset
+### Handling Missing Values
 
-Generated Outputs
+* Filled missing values in the **Age** column using the **Median**
+* Filled missing values in the **Embarked** column using the **Mode**
+* Replaced missing values in the **Cabin** column with **"Unknown"**
 
-The project automatically generates the following files inside the output folder:
+### Duplicate Removal
 
-- Titanic_Cleaned.csv
-- Titanic_Detailed_Report.txt
-- Survival_Count.png
-- Gender_Distribution.png
-- Passenger_Class_Distribution.png
-- Age_Distribution.png
+* Identified duplicate records
+* Removed duplicate entries from the dataset
 
-Technologies Used
+---
 
-- Python
-- Pandas
-- Matplotlib
+## 📈 Generated Outputs
 
-Project Structure
+The script automatically generates the following files inside the `output/` folder:
 
+| File Name                        | Description                        |
+| -------------------------------- | ---------------------------------- |
+| Titanic_Cleaned.csv              | Cleaned dataset                    |
+| Titanic_Detailed_Report.txt      | Detailed data analysis report      |
+| Survival_Count.png               | Survival count visualization       |
+| Gender_Distribution.png          | Gender distribution chart          |
+| Passenger_Class_Distribution.png | Passenger class distribution chart |
+| Age_Distribution.png             | Age distribution histogram         |
+
+---
+
+## 🛠 Technologies Used
+
+* Python
+* Pandas
+* Matplotlib
+
+---
+
+## 📂 Project Structure
+
+```text
 data-cleaning-reporting-automation-titanic/
 │
 ├── train.csv
@@ -74,34 +108,72 @@ data-cleaning-reporting-automation-titanic/
     ├── Gender_Distribution.png
     ├── Passenger_Class_Distribution.png
     └── Age_Distribution.png
+```
 
-Installation
+---
+
+## ⚙ Installation
 
 Install the required libraries:
 
+```bash
 pip install pandas matplotlib
+```
 
-How to Run
+---
 
-1. Download the Titanic dataset and place "train.csv" in the project folder.
-2. Open the project in Python IDLE or any Python IDE.
-3. Run the script:
+## ▶ How to Run
 
+### Step 1
+
+Download the Titanic dataset and place `train.csv` inside the project folder.
+
+### Step 2
+
+Open the project in Python IDLE, VS Code, PyCharm, or any Python IDE.
+
+### Step 3
+
+Run the script:
+
+```bash
 python Titanic_Automation.py
+```
 
-4. The cleaned dataset, report, and visualizations will be automatically generated inside the "output" folder.
+### Step 4
 
-Learning Outcomes
+The cleaned dataset, report, and visualizations will be automatically generated inside the `output/` folder.
+
+---
+
+## 📷 Sample Outputs
+
+The project generates:
+
+* Survival Count Chart
+* Gender Distribution Chart
+* Passenger Class Distribution Chart
+* Age Distribution Histogram
+* Cleaned Dataset CSV
+* Detailed Analysis Report
+
+---
+
+## 🎓 Learning Outcomes
 
 Through this project, the following concepts were learned:
 
-- Data preprocessing and cleaning
-- Handling missing values
-- Duplicate data removal
-- Automated report generation
-- Data visualization
-- Workflow automation using Python
+* Data Preprocessing
+* Missing Value Handling
+* Duplicate Data Removal
+* Automated Report Generation
+* Data Visualization using Matplotlib
+* Workflow Automation using Python
 
-Conclusion
+---
+
+## ✅ Conclusion
 
 This project successfully demonstrates an automated data cleaning and reporting workflow using the Titanic dataset. By integrating preprocessing, reporting, and visualization into a single Python script, the project improves reporting efficiency and supports data-driven decision-making.
+
+---
